@@ -6,7 +6,7 @@
 | --- | --- |
 | 学号 | 202430451954 |
 | 姓名 | 曾秋泽 |
-| 源码仓库地址 | https://github.com/xiaoze9178/- |
+| 源码仓库地址 | https://github.com/xiaoze9178/paper-days |
 | 在线部署地址 | https://paper.xiaozecarlog.cn |
 
 本机工作目录现已配置 **MySQL 8.0.46，127.0.0.1:3306/paper_days**，已有 SQLite 商品和订单已迁移并保留原文件。连接凭据仅位于本机被忽略的 `.env`，详情见 [docs/MySQL配置说明.md](docs/MySQL配置说明.md)。
