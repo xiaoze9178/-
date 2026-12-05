@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "version": "1.0.3",
+  "verifiedAt": "2026-11-17T12:22:05.21Z",
+  "newHomeObserved": true,
+  "adminManagementLinkObserved": true,
+  "autoLoginRestoredInCurrentWindowsProfile": true,
+  "startupStatus": "restored",
+  "credentialEncrypted": true,
+  "aclProtected": true,
+  "screenshot": "installed-home.png"
+}

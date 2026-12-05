@@ -1,0 +1,11 @@
+{
+  "aligned": true,
+  "chineseLeft": 52.33333587646485,
+  "englishLeft": 52.33333587646485,
+  "expectedLeft": 52.33333396911621,
+  "headerImageCount": 0,
+  "horizontalOverflow": false,
+  "stylesheet": "/static/style.css?v=20261029-brand",
+  "textAlign": "left",
+  "viewportWidth": 1280
+}

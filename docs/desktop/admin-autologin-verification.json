@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "version": "1.0.2",
+  "verifiedAt": "2026-10-31T02:22:32.815Z",
+  "normalLaunchAdminObserved": true,
+  "logoutObserved": true,
+  "closedBeforeRelaunch": true,
+  "relaunchAdminObserved": true,
+  "adminManagementLinkObserved": true,
+  "credentialEncrypted": true,
+  "aclProtected": true,
+  "aclPrincipals": [
+    "NT AUTHORITY\\SYSTEM",
+    "哈基泽\\曾秋泽"
+  ],
+  "passwordInPackage": false,
+  "startupStatus": "restored",
+  "applicationPath": "C:\\Users\\曾秋泽\\AppData\\Local\\PaperDays\\app-1.0.2\\PaperDays.exe",
+  "screenshot": "installed-home.png",
+  "uiEvidence": "admin-autologin-ui.txt"
+}

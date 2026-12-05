@@ -1,0 +1,7 @@
+{
+  "backup": "paper-days-20261029-080615-124670.json",
+  "mysql_restore_to_separate_empty_database": true,
+  "all_rows_equal": true,
+  "source_database_untouched": true,
+  "temporary_database_removed": true
+}

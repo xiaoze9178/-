@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "version": "1.0.3",
+  "checkedAt": "2026-11-17T12:20:38.008Z",
+  "iconFrames": 7,
+  "asarEntries": 67,
+  "checks": {
+    "installerIcon": true,
+    "applicationIcon": true,
+    "installedApplicationIcon": true,
+    "installedLauncherIcon": true,
+    "sourceArchiveIsolated": true,
+    "hardenedFuses": true
+  },
+  "sourceIconSHA256": "1797138885abc4bfbb0a1cebe91678c36e91d04820c15c9651910d5c85c5a0d8",
+  "installerSHA256": "12b9d1c030d55db65c186540195973ec07b6906fbf4bb310fa1b3883d1fd2eb5"
+}

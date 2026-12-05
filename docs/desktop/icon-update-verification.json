@@ -1,0 +1,47 @@
+{
+  "version": "1.0.1",
+  "background": "#2563EB",
+  "foreground": "#FFFFFF",
+  "character": "纸",
+  "typeface": "楷体 (KaiTi)",
+  "glyphOutlined": true,
+  "fontFileBundled": false,
+  "iconFrames": [
+    16,
+    24,
+    32,
+    48,
+    64,
+    128,
+    256
+  ],
+  "installedPackage": {
+    "passed": true,
+    "version": "1.0.1",
+    "checkedAt": "2026-10-29T14:11:11.151Z",
+    "iconFrames": 7,
+    "asarEntries": 66,
+    "checks": {
+      "installerIcon": true,
+      "applicationIcon": true,
+      "installedApplicationIcon": true,
+      "installedLauncherIcon": true,
+      "sourceArchiveIsolated": true,
+      "hardenedFuses": true
+    },
+    "sourceIconSHA256": "1797138885abc4bfbb0a1cebe91678c36e91d04820c15c9651910d5c85c5a0d8",
+    "installerSHA256": "10a7dd6615d3405cd064856bbdabbd7025261f6a6225af1568e263586a8c514e"
+  },
+  "portable": {
+    "version": "1.0.1",
+    "portable_sha256": "5481a25285554c99e013f5ec3cd05a219b8aa7fd1f8ce1a2ff254effad831f4a",
+    "zip_crc_ok": true,
+    "extracted_file_hashes_ok": true,
+    "verified_files": 74,
+    "extracted_directory": "E:\\各项大作业\\CS实验\\_work\\portable-check-7e09289c320b495b82a0def1cdf0a5ca\\纸间商店",
+    "executable": "E:\\各项大作业\\CS实验\\_work\\portable-check-7e09289c320b495b82a0def1cdf0a5ca\\纸间商店\\PaperDays.exe",
+    "launched_pid": 39744
+  },
+  "preview": "docs/desktop/icon-preview.png",
+  "checkedAt": "2026-10-29T22:16:20.0163503+08:00"
+}

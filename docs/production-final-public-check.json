@@ -1,0 +1,44 @@
+{
+  "url": "https://paper.xiaozecarlog.cn",
+  "after_task_restart": true,
+  "carlog_https_200": true,
+  "checks": [
+    {
+      "path": "/api/health",
+      "status": 200,
+      "milliseconds": 377,
+      "health": {
+        "database": "mysql",
+        "status": "ok"
+      }
+    },
+    {
+      "path": "/api/products",
+      "status": 200,
+      "milliseconds": 318,
+      "products": 12,
+      "first_product_stock": 48
+    },
+    {
+      "path": "/.env",
+      "status": 404,
+      "milliseconds": 150
+    },
+    {
+      "path": "/source-manifest.json",
+      "status": 404,
+      "milliseconds": 122
+    },
+    {
+      "path": "/scripts/production_bootstrap.py",
+      "status": 404,
+      "milliseconds": 1361
+    },
+    {
+      "path": "/instance/outbox/1.eml",
+      "status": 404,
+      "milliseconds": 301
+    }
+  ],
+  "local_backup_sha256_verified": true
+}

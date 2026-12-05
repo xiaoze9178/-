@@ -1,0 +1,23 @@
+{
+  "test_user_removed": 2,
+  "test_order_removed": 1,
+  "test_stock_restored_by": 1,
+  "backup": {
+    "file": "paper-days-20261029-080615-124670.json",
+    "sha256": "f85b046d242903ecad5b2cc9bb7836d4a3acf45b53ac366a740516b268194c4e",
+    "rows": {
+      "products": 12,
+      "users": 1,
+      "cart_items": 0,
+      "orders": 0,
+      "notifications": 0,
+      "order_items": 0
+    }
+  },
+  "backup_sha256_verified": true,
+  "backup_restored_to_isolated_sqlite": true,
+  "all_restored_rows_equal": true,
+  "carlog_table_count": 20,
+  "carlog_tables_unchanged": true,
+  "changed_carlog_tables": []
+}

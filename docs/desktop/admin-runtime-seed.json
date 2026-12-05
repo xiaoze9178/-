@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "phase": "seed",
+  "encryptedCredential": true,
+  "status": "restored",
+  "loginRequests": 1,
+  "remoteHasNoNativeBridge": true
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fff8eb" />
+    <meta
+      name="description"
+      content="纸间 PAPER & DAYS，一间收藏日常灵感的文具生活商店。"
+    />
+    <title>纸间 PAPER & DAYS · 把日常写成喜欢的样子</title>
+    <link rel="icon" href="/static/images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/static/style.css?v=20261122" />
+    <script src="/static/app.js?v=20261117" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#/" aria-label="纸间首页"
+          ><span>纸间<small>PAPER & DAYS</small></span></a
+        >
+        <nav id="navigation" aria-label="主导航"></nav>
+        <div id="account" class="account"></div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <p class="loading" role="status">正在打开纸间…</p>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <a class="brand" href="#/">纸间<small>PAPER & DAYS</small></a>
+          <p>文具与生活选物</p>
+        </div>
+        <nav class="footer-nav" aria-label="页脚导航">
+          <a href="#/shop">好物商城</a>
+          <a href="#/orders">我的订单</a>
+          <a href="#/cart">购物车</a>
+        </nav>
+        <div class="footer-note">
+          <p>课程实验项目 ｜ 模拟支付，不产生真实扣款</p>
+          <p>© 2026 纸间 PAPER &amp; DAYS</p>
+          {% if config.ICP_NUMBER %}
+          <p><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">{{ config.ICP_NUMBER }}</a></p>
+          {% endif %}
+        </div>
+      </div>
+    </footer>
+    <dialog id="modal" aria-labelledby="modal-title"></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <noscript>本站需要启用 JavaScript 才能完成登录、购买和管理操作。</noscript>
+  </body>
+</html>

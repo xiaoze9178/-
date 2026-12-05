@@ -1,0 +1,229 @@
+{
+  "checked_at_utc": "2026-10-29T08:04:22.284132+00:00",
+  "url": "https://paper.xiaozecarlog.cn",
+  "tls": {
+    "version": "TLSv1.3",
+    "subjectAltName": [
+      [
+        "DNS",
+        "paper.xiaozecarlog.cn"
+      ]
+    ],
+    "issuer": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "Let's Encrypt"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "YE1"
+        ]
+      ]
+    ],
+    "notAfter": "Jan 27 07:04:50 2027 GMT"
+  },
+  "passed": 41,
+  "checks": [
+    "HTTP redirects to HTTPS",
+    "GET / status 200",
+    "Chinese storefront and footer",
+    "HSTS enabled",
+    "GET /api/session status 200",
+    "Demo shortcuts disabled",
+    "Production secure cookie",
+    "API not cached",
+    "GET /api/products status 200",
+    "Twelve catalog products",
+    "GET /static/images/notebook.svg status 200",
+    "Caddy serves SVG asset",
+    "POST /api/orders status 403",
+    "GET /api/admin/stats status 401",
+    "POST /api/auth/login status 401",
+    "POST /api/auth/login status 401",
+    "POST /api/auth/register status 201",
+    "Registration creates customer",
+    "GET /api/admin/stats status 403",
+    "PUT /api/cart/1 status 200",
+    "GET /api/cart status 200",
+    "Cart amount calculated by server",
+    "POST /api/orders status 201",
+    "POST /api/orders status 200",
+    "Checkout is idempotent",
+    "POST /api/orders/1/pay status 200",
+    "Simulated payment",
+    "GET /api/session status 200",
+    "POST /api/auth/login status 200",
+    "POST /api/admin/orders/1/ship status 200",
+    "Administrator ships order",
+    "POST /api/orders/1/complete status 200",
+    "Customer confirms receipt",
+    "Two mail previews produced",
+    "GET /api/admin/stats status 200",
+    "GET /api/admin/stats.csv status 200",
+    "Sales CSV export",
+    "POST /api/auth/logout status 200",
+    "GET /api/admin/stats status 401",
+    "POST /api/auth/logout status 200",
+    "CarLog public website available"
+  ],
+  "requests": [
+    {
+      "path": "/",
+      "method": "GET",
+      "status": 200,
+      "milliseconds": 626
+    },
+    {
+      "path": "/api/session",
+      "method": "GET",
+      "status": 200,
+      "milliseconds": 323
+    },
+    {
+      "path": "/api/products",
+      "method": "GET",
+      "status": 200,
+      "milliseconds": 213
+    },
+    {
+      "path": "/static/images/notebook.svg",
+      "method": "GET",
+      "status": 200,
+      "milliseconds": 149
+    },
+    {
+      "path": "/api/orders",
+      "method": "POST",
+      "status": 403,
+      "milliseconds": 1491
+    },
+    {
+      "path": "/api/admin/stats",
+      "method": "GET",
+      "status": 401,
+      "milliseconds": 173
+    },
+    {
+      "path": "/api/auth/login",
+      "method": "POST",
+      "status": 401,
+      "milliseconds": 401
+    },
+    {
+      "path": "/api/auth/login",
+      "method": "POST",
+      "status": 401,
+      "milliseconds": 587
+    },
+    {
+      "path": "/api/auth/register",
+      "method": "POST",
+      "status": 201,
+      "milliseconds": 411
+    },
+    {
+      "path": "/api/admin/stats",
+      "method": "GET",
+      "status": 403,
+      "milliseconds": 200
+    },
+    {
+      "path": "/api/cart/1",
+      "method": "PUT",
+      "status": 200,
+      "milliseconds": 1282
+    },
+    {
+      "path": "/api/cart",
+      "method": "GET",
+      "status": 200,
+      "milliseconds": 93
+    },
+    {
+      "path": "/api/orders",
+      "method": "POST",
+      "status": 201,
+      "milliseconds": 96
+    },
+    {
+      "path": "/api/orders",
+      "method": "POST",
+      "status": 200,
+      "milliseconds": 1172
+    },
+    {
+      "path": "/api/orders/1/pay",
+      "method": "POST",
+      "status": 200,
+      "milliseconds": 147
+    },
+    {
+      "path": "/api/session",
+      "method": "GET",
+      "status": 200,
+      "milliseconds": 104
+    },
+    {
+      "path": "/api/auth/login",
+      "method": "POST",
+      "status": 200,
+      "milliseconds": 420
+    },
+    {
+      "path": "/api/admin/orders/1/ship",
+      "method": "POST",
+      "status": 200,
+      "milliseconds": 168
+    },
+    {
+      "path": "/api/orders/1/complete",
+      "method": "POST",
+      "status": 200,
+      "milliseconds": 147
+    },
+    {
+      "path": "/api/admin/stats",
+      "method": "GET",
+      "status": 200,
+      "milliseconds": 1429
+    },
+    {
+      "path": "/api/admin/stats.csv",
+      "method": "GET",
+      "status": 200,
+      "milliseconds": 152
+    },
+    {
+      "path": "/api/auth/logout",
+      "method": "POST",
+      "status": 200,
+      "milliseconds": 1513
+    },
+    {
+      "path": "/api/admin/stats",
+      "method": "GET",
+      "status": 401,
+      "milliseconds": 390
+    },
+    {
+      "path": "/api/auth/logout",
+      "method": "POST",
+      "status": 200,
+      "milliseconds": 517
+    }
+  ],
+  "test_order_id": 1,
+  "test_user_id": 2,
+  "test_data_cleanup_pending": false,
+  "cleanup_evidence": "final-audit.json",
+  "test_order_removed": 1
+}

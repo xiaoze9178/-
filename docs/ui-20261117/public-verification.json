@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "verifiedAt": "2026-11-17T12:21:43.3262512Z",
+  "uiVersion": "20261117",
+  "appHealth": "ok",
+  "database": "mysql",
+  "carlogHealth": true,
+  "publicProductCount": 12,
+  "guestSession": true,
+  "staticHashesVerified": 15,
+  "deployment": {
+    "deployed": true,
+    "checkedAt": "2026-11-17T12:18:28.5900285Z",
+    "changedFiles": 16,
+    "paperHealthy": true,
+    "carlogHealthy": true,
+    "backup": "C:\\PaperDays\\deployment\\ui-20261117-f2a9064b\\backup"
+  }
+}

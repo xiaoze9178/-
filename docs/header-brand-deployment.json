@@ -1,0 +1,26 @@
+{
+  "publicUrl": "https://paper.xiaozecarlog.cn/",
+  "visual": {
+    "aligned": true,
+    "chineseLeft": 52.33333587646485,
+    "englishLeft": 52.33333587646485,
+    "expectedLeft": 52.33333396911621,
+    "headerImageCount": 0,
+    "horizontalOverflow": false,
+    "stylesheet": "/static/style.css?v=20261029-brand",
+    "textAlign": "left",
+    "viewportWidth": 1280
+  },
+  "deployment": {
+    "deployed": true,
+    "checkedAtUtc": "2026-10-29T14:39:04.1667944Z",
+    "backup": "C:\\PaperDays\\deployment\\header-brand-20261029-a59068e6\\backup",
+    "templateSha256": "DD6E8102D503AD58C6ECF5081875AEAC8139AD18F9F2C28458BEF29BB0F7591A",
+    "styleSha256": "FF280ADEED7F335D15778463F43766FD22BF886AE3F2B0B02568898EC9C05D4B",
+    "paperHealthy": true,
+    "carlogHealthy": true
+  },
+  "restartRecoveryVerified": true,
+  "publicHealthVerified": true,
+  "carlogPublicHealthVerified": true
+}

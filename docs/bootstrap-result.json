@@ -1,0 +1,12 @@
+{
+  "database": "paper_days",
+  "catalog_products": 12,
+  "default_demo_accounts": false,
+  "carlog_tables_unchanged": true,
+  "carlog_table_count": 20,
+  "grants": [
+    "GRANT USAGE ON *.* TO `paper_days_app`@`127.0.0.1`",
+    "GRANT SELECT, INSERT, UPDATE, DELETE ON `paper_days`.* TO `paper_days_app`@`127.0.0.1`"
+  ],
+  "icp_number": "苏ICP备2026078339号-1"
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+    <title>纸间商店</title>
+    <link rel="stylesheet" href="status.css">
+    <script src="status.js" defer></script>
+  </head>
+  <body>
+    <main class="connection">
+      <div class="cover">
+        <img src="../assets/paper.png" alt="" width="64" height="64">
+        <p class="brand">纸间<small>PAPER &amp; DAYS</small></p>
+      </div>
+      <section class="content" aria-labelledby="heading">
+        <div class="ink-rule" aria-hidden="true"></div>
+        <h1 id="heading">正在打开纸间</h1>
+        <p id="message" role="status">正在连接商店，请稍候。</p>
+        <button id="retry" type="button" hidden>重新连接 <span aria-hidden="true">↗</span></button>
+        <p class="hint" id="hint">paper.xiaozecarlog.cn</p>
+      </section>
+    </main>
+  </body>
+</html>

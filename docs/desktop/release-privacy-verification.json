@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "version": "1.0.3",
+  "source_sensitive_values_absent": true,
+  "app_sensitive_values_absent": true,
+  "private_configuration_files_excluded": true,
+  "portable_asar_matches": true
+}

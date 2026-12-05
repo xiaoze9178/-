@@ -1,0 +1,25 @@
+{
+  "iconSha256": "1797138885abc4bfbb0a1cebe91678c36e91d04820c15c9651910d5c85c5a0d8",
+  "iconFile": "C:\\Users\\曾秋泽\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\Local\\PaperDays\\shortcut-icons\\paper-1797138885abc4bf.ico",
+  "shortcuts": [
+    {
+      "path": "C:\\Users\\曾秋泽\\Desktop\\纸间商店.lnk",
+      "oldIcon": "C:\\Users\\曾秋泽\\AppData\\Local\\PaperDays\\PaperDays.exe,0",
+      "newIcon": "C:\\Users\\曾秋泽\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\Local\\PaperDays\\shortcut-icons\\paper-1797138885abc4bf.ico,0",
+      "targetPreserved": true,
+      "appIdPreserved": true
+    },
+    {
+      "path": "C:\\Users\\曾秋泽\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Paper & Days\\纸间商店.lnk",
+      "oldIcon": "C:\\Users\\曾秋泽\\AppData\\Local\\PaperDays\\PaperDays.exe,0",
+      "newIcon": "C:\\Users\\曾秋泽\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\Local\\PaperDays\\shortcut-icons\\paper-1797138885abc4bf.ico,0",
+      "targetPreserved": true,
+      "appIdPreserved": true
+    }
+  ],
+  "backup": "E:\\各项大作业\\CS实验\\_work\\shortcut-icons-20261029-142621-375",
+  "targetedShellRefresh": true,
+  "explorerDesktopBlueIconObserved": true,
+  "actualShortcutLaunchVersion": "1.0.1",
+  "actualShortcutLaunchPath": "C:\\Users\\曾秋泽\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\Local\\PaperDays\\app-1.0.1\\PaperDays.exe"
+}

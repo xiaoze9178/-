@@ -1,0 +1,21 @@
+{
+  "version": "1.0.3",
+  "paperShortcuts": [
+    {
+      "path": "C:\\Users\\曾秋泽\\Desktop\\纸间商店.lnk",
+      "target": "C:\\Users\\曾秋泽\\AppData\\Local\\PaperDays\\PaperDays.exe",
+      "icon": "C:\\Users\\曾秋泽\\AppData\\Local\\PaperDays\\shortcut-icons\\paper-1797138885abc4bf.ico,0",
+      "appId": "com.squirrel.PaperDays.PaperDays",
+      "targetExists": true
+    },
+    {
+      "path": "C:\\Users\\曾秋泽\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Paper & Days\\纸间商店.lnk",
+      "target": "C:\\Users\\曾秋泽\\AppData\\Local\\PaperDays\\PaperDays.exe",
+      "icon": "C:\\Users\\曾秋泽\\AppData\\Local\\PaperDays\\shortcut-icons\\paper-1797138885abc4bf.ico,0",
+      "appId": "com.squirrel.PaperDays.PaperDays",
+      "targetExists": true
+    }
+  ],
+  "carlogShortcutsUnchanged": true,
+  "installerSignature": "NotSigned"
+}

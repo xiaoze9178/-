@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": {
+    "homeFeatured": true,
+    "homeCategoryEntry": true,
+    "searchAndProductDetail": true,
+    "customerLogin": true,
+    "cartQuantity": true,
+    "checkoutPaymentMail": true,
+    "statisticsAndCsv": true,
+    "editProductDialog": true,
+    "shipping": true,
+    "receiptConfirmed": true,
+    "mobileLayouts": true
+  },
+  "consoleErrors": []
+}
